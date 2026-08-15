@@ -14,7 +14,7 @@ const PRODUCTS = {
         price: "\u20b93,500",
         priceNote: "",
         description: "A festive knitted throw with green Christmas trees and red stars, perfect for cosy winter evenings.",
-        size: "70 x 100 cm",
+        size: "120 x 150 cm / 120 x 180 cm",
         personalizable: false,
         colors: [
             { name: "Natural", image: "throw-christmas-tree.jpg" }
@@ -28,7 +28,7 @@ const PRODUCTS = {
         price: "\u20b93,500",
         priceNote: "",
         description: "A bold geometric maze pattern knitted in red and cream for a graphic, modern look.",
-        size: "70 x 100 cm",
+        size: "120 x 150 cm / 120 x 180 cm",
         personalizable: false,
         colors: [
             { name: "Red", image: "throw-maze-red.jpg" }
@@ -42,7 +42,7 @@ const PRODUCTS = {
         price: "\u20b93,500",
         priceNote: "",
         description: "A classic diamond checkerboard knit in soft green and cream tones.",
-        size: "70 x 100 cm",
+        size: "120 x 150 cm / 120 x 180 cm",
         personalizable: false,
         colors: [
             { name: "Green", image: "throw-checkerboard-green.jpg" }
@@ -56,7 +56,7 @@ const PRODUCTS = {
         price: "\u20b93,500",
         priceNote: "",
         description: "A warm red and cream diamond check, knitted for everyday elegance.",
-        size: "70 x 100 cm",
+        size: "120 x 150 cm / 120 x 180 cm",
         personalizable: false,
         colors: [
             { name: "Red", image: "throw-diamond-red.jpg" }
@@ -70,7 +70,7 @@ const PRODUCTS = {
         price: "\u20b93,500",
         priceNote: "",
         description: "Bold red, white and green vertical stripes knitted into a festive statement throw.",
-        size: "70 x 100 cm",
+        size: "120 x 150 cm / 120 x 180 cm",
         personalizable: false,
         colors: [
             { name: "Multicolour", image: "throw-stripe-christmas.jpg" }
@@ -84,7 +84,7 @@ const PRODUCTS = {
         price: "\u20b93,500",
         priceNote: "",
         description: "A textured cream knit finished with a bold chevron border in deep green.",
-        size: "70 x 100 cm",
+        size: "120 x 150 cm / 120 x 180 cm",
         personalizable: false,
         colors: [
             { name: "Cream", image: "throw-chevron-border-cream.jpg" }
@@ -98,7 +98,7 @@ const PRODUCTS = {
         price: "\u20b93,500",
         priceNote: "",
         description: "A classic fair isle reindeer motif bordered with a traditional snowflake pattern.",
-        size: "70 x 100 cm",
+        size: "120 x 150 cm / 120 x 180 cm",
         personalizable: false,
         colors: [
             { name: "Natural", image: "throw-reindeer.jpg" }
@@ -112,7 +112,7 @@ const PRODUCTS = {
         price: "\u20b93,500",
         priceNote: "",
         description: "A timeless solid knit throw in a soft, everyday palette, available in five colours.",
-        size: "70 x 100 cm",
+        size: "120 x 150 cm / 120 x 180 cm",
         personalizable: false,
         colors: [
             { name: "Mint", image: "throw-solid-mint.jpg" },
@@ -130,7 +130,7 @@ const PRODUCTS = {
         price: "\u20b93,500",
         priceNote: "",
         description: "A cream base knitted with playful pink, grey and mustard stripes.",
-        size: "70 x 100 cm",
+        size: "120 x 150 cm / 120 x 180 cm",
         personalizable: false,
         colors: [
             { name: "Cream Multi", image: "throw-stripe-multicolor.jpg" }
@@ -144,7 +144,7 @@ const PRODUCTS = {
         price: "\u20b93,500",
         priceNote: "",
         description: "Rich maroon, pink and sage colour-blocking knitted into one elegant throw.",
-        size: "70 x 100 cm",
+        size: "120 x 150 cm / 120 x 180 cm",
         personalizable: false,
         colors: [
             { name: "Multicolour", image: "throw-colorblock.jpg" }
@@ -158,7 +158,7 @@ const PRODUCTS = {
         price: "\u20b93,500",
         priceNote: "",
         description: "A marled speckle knit with a graphic, textural finish, available in two colourways.",
-        size: "70 x 100 cm",
+        size: "120 x 150 cm / 120 x 180 cm",
         personalizable: false,
         colors: [
             { name: "Black", image: "throw-speckle-black.jpg" },
@@ -173,7 +173,7 @@ const PRODUCTS = {
         price: "\u20b93,500",
         priceNote: "",
         description: "An abstract marbled knit in black and white for a bold, modern edge.",
-        size: "70 x 100 cm",
+        size: "120 x 150 cm / 120 x 180 cm",
         personalizable: false,
         colors: [
             { name: "Black/White", image: "throw-marble.jpg" }
@@ -187,7 +187,7 @@ const PRODUCTS = {
         price: "\u20b93,500",
         priceNote: "",
         description: "A timeless houndstooth check knitted in black and cream.",
-        size: "70 x 100 cm",
+        size: "120 x 150 cm / 120 x 180 cm",
         personalizable: false,
         colors: [
             { name: "Black", image: "throw-houndstooth-black.jpg" }
@@ -201,7 +201,7 @@ const PRODUCTS = {
         price: "\u20b93,500",
         priceNote: "",
         description: "Soft cream petal motifs knitted onto a deep black ground.",
-        size: "70 x 100 cm",
+        size: "120 x 150 cm / 120 x 180 cm",
         personalizable: false,
         colors: [
             { name: "Black", image: "throw-petal-black.jpg" }
@@ -215,7 +215,7 @@ const PRODUCTS = {
         price: "\u20b93,500",
         priceNote: "",
         description: "A sharp zigzag chevron knit, available in a warm tan or bold black colourway.",
-        size: "70 x 100 cm",
+        size: "120 x 150 cm / 120 x 180 cm",
         personalizable: false,
         colors: [
             { name: "Tan", image: "throw-chevron-zigzag-tan.jpg" },
@@ -230,7 +230,7 @@ const PRODUCTS = {
         price: "\u20b93,500",
         priceNote: "",
         description: "A playful star-shaped houndstooth knit in navy and cream.",
-        size: "70 x 100 cm",
+        size: "120 x 150 cm / 120 x 180 cm",
         personalizable: false,
         colors: [
             { name: "Navy", image: "throw-star-houndstooth.jpg" }
@@ -244,7 +244,7 @@ const PRODUCTS = {
         price: "\u20b95,500",
         priceNote: "",
         description: "A classic red and green tartan knit backed with soft sherpa fleece.",
-        size: "70 x 100 cm",
+        size: "120 x 150 cm / 120 x 180 cm",
         personalizable: false,
         colors: [
             { name: "Multicolour", image: "throw-tartan-plaid.jpg" }
@@ -258,7 +258,7 @@ const PRODUCTS = {
         price: "\u20b93,500",
         priceNote: "",
         description: "A simple, textured cream knit finished with a soft tasselled fringe.",
-        size: "70 x 100 cm",
+        size: "120 x 150 cm / 120 x 180 cm",
         personalizable: false,
         colors: [
             { name: "Cream", image: "throw-fringed-cream.jpg" }
@@ -272,10 +272,181 @@ const PRODUCTS = {
         price: "\u20b93,500",
         priceNote: "",
         description: "A classic black and cream houndstooth check, knitted into a soft, foldable throw.",
-        size: "70 x 100 cm",
+        size: "120 x 150 cm / 120 x 180 cm",
         personalizable: false,
         colors: [
             { name: "Black", image: "throw-houndstooth-fold.jpg" }
+        ]
+    },
+
+    "throw-mosaic-circle": {
+        category: "Luxe Throws",
+        categoryLink: "throws.html",
+        name: "Mosaic Circle Throw",
+        price: "\u20b93,500",
+        priceNote: "",
+        description: "A bold geometric mosaic of interlocking circles, knitted in rust, olive, black and cream.",
+        size: "120 x 150 cm / 120 x 180 cm",
+        personalizable: false,
+        colors: [
+            { name: "Multicolour", image: "throw-mosaic-circle.jpg" }
+        ]
+    },
+
+    "throw-diamond-lattice": {
+        category: "Luxe Throws",
+        categoryLink: "throws.html",
+        name: "Diamond Lattice Knit Throw",
+        price: "\u20b93,500",
+        priceNote: "",
+        description: "A cream knitted throw with a textured diamond lattice and delicate floral motif.",
+        size: "120 x 150 cm / 120 x 180 cm",
+        personalizable: false,
+        colors: [
+            { name: "Cream", image: "throw-diamond-lattice.jpg" }
+        ]
+    },
+
+    "throw-alpine-chevron": {
+        category: "Luxe Throws",
+        categoryLink: "throws.html",
+        name: "Alpine Chevron Throw",
+        price: "\u20b93,500",
+        priceNote: "",
+        description: "A festive zigzag chevron knit in red, forest green, sage and cream.",
+        size: "120 x 150 cm / 120 x 180 cm",
+        personalizable: false,
+        colors: [
+            { name: "Multicolour", image: "throw-alpine-chevron.jpg" }
+        ]
+    },
+
+    "throw-textured-knit": {
+        category: "Luxe Throws",
+        categoryLink: "throws.html",
+        name: "Textured Knit Throw",
+        price: "\u20b93,500",
+        priceNote: "",
+        description: "A finely textured seed-stitch knit throw, available in three earthy colourways.",
+        size: "120 x 150 cm / 120 x 180 cm",
+        personalizable: false,
+        colors: [
+            { name: "Sage", image: "throw-textured-knit-sage.jpg" },
+            { name: "Navy", image: "throw-textured-knit-navy.jpg" },
+            { name: "Olive", image: "throw-textured-knit-olive.jpg" }
+        ]
+    },
+
+    "throw-diagonal-lace": {
+        category: "Luxe Throws",
+        categoryLink: "throws.html",
+        name: "Diagonal Lace Stripe Throw",
+        price: "\u20b93,500",
+        priceNote: "",
+        description: "A lacy diagonal stripe knit in red, green and cream, perfect for festive styling.",
+        size: "120 x 150 cm / 120 x 180 cm",
+        personalizable: false,
+        colors: [
+            { name: "Multicolour", image: "throw-diagonal-lace.jpg" }
+        ]
+    },
+
+    "throw-gnome": {
+        category: "Luxe Throws",
+        categoryLink: "throws.html",
+        name: "Christmas Gnome Throw",
+        price: "\u20b93,500",
+        priceNote: "",
+        description: "A charming grey knitted throw scattered with red and white Christmas gnomes and stars.",
+        size: "120 x 150 cm / 120 x 180 cm",
+        personalizable: false,
+        colors: [
+            { name: "Grey", image: "throw-gnome.jpg" }
+        ]
+    },
+
+    "throw-scattered-pine": {
+        category: "Luxe Throws",
+        categoryLink: "throws.html",
+        name: "Scattered Pine Throw",
+        price: "\u20b93,500",
+        priceNote: "",
+        description: "A cream knitted throw scattered with a red pine tree print.",
+        size: "120 x 150 cm / 120 x 180 cm",
+        personalizable: false,
+        colors: [
+            { name: "Cream", image: "throw-scattered-pine.jpg" }
+        ]
+    },
+
+    "throw-nordic-sampler": {
+        category: "Luxe Throws",
+        categoryLink: "throws.html",
+        name: "Nordic Sampler Throw",
+        price: "\u20b93,500",
+        priceNote: "",
+        description: "A festive red and white knitted throw with a Nordic-inspired sampler of snowflakes, stars and stockings.",
+        size: "120 x 150 cm / 120 x 180 cm",
+        personalizable: false,
+        colors: [
+            { name: "Red", image: "throw-nordic-sampler.jpg" }
+        ]
+    },
+
+    "throw-nordic-snowflake": {
+        category: "Luxe Throws",
+        categoryLink: "throws.html",
+        name: "Nordic Snowflake Throw",
+        price: "\u20b93,500",
+        priceNote: "",
+        description: "A soft white knitted throw bordered in red, finished with a scattering of snowflakes.",
+        size: "120 x 150 cm / 120 x 180 cm",
+        personalizable: false,
+        colors: [
+            { name: "White", image: "throw-nordic-snowflake.jpg" }
+        ]
+    },
+
+    "throw-pine-grid": {
+        category: "Luxe Throws",
+        categoryLink: "throws.html",
+        name: "Pine Grid Throw",
+        price: "\u20b95,500",
+        priceNote: "",
+        description: "An all-over grid of knitted pine trees, available in red or forest green.",
+        size: "120 x 150 cm / 120 x 180 cm",
+        personalizable: false,
+        colors: [
+            { name: "Red", image: "throw-pine-grid-red.jpg" },
+            { name: "Green", image: "throw-pine-grid-green.jpg" }
+        ]
+    },
+
+    "throw-peppermint": {
+        category: "Luxe Throws",
+        categoryLink: "throws.html",
+        name: "Peppermint Candy Cane Throw",
+        price: "\u20b95,500",
+        priceNote: "",
+        description: "A festive cream knitted throw scattered with peppermint swirls and candy canes, reversible to a solid red back.",
+        size: "120 x 150 cm / 120 x 180 cm",
+        personalizable: false,
+        colors: [
+            { name: "Cream", image: "throw-peppermint.jpg" }
+        ]
+    },
+
+    "throw-ornament-garland": {
+        category: "Luxe Throws",
+        categoryLink: "throws.html",
+        name: "Ornament Garland Throw",
+        price: "\u20b95,500",
+        priceNote: "",
+        description: "A cream knitted throw featuring a whimsical garland of mittens, ornaments and candy canes, reversible to a solid red back.",
+        size: "120 x 150 cm / 120 x 180 cm",
+        personalizable: false,
+        colors: [
+            { name: "Cream", image: "throw-ornament-garland.jpg" }
         ]
     },
 
@@ -380,13 +551,13 @@ const PRODUCTS = {
     },
 
     "baby-blanket-zebra": {
-        category: "Baby Blankets",
+        category: "Baby Throws & Blankets",
         categoryLink: "baby-blankets.html",
         name: "Zebra Baby Blanket",
         price: "\u20b93,000",
         priceNote: "",
         description: "A beautifully soft knitted blanket with a playful zebra motif, designed to keep little ones warm and cosy.",
-        size: "75 x 100 cm",
+        size: "100 x 100 cm",
         personalizable: false,
         colors: [
             { name: "Grey", image: "baby-blanket-zebra.jpg" }
@@ -394,13 +565,13 @@ const PRODUCTS = {
     },
 
     "baby-blanket-fox": {
-        category: "Baby Blankets",
+        category: "Baby Throws & Blankets",
         categoryLink: "baby-blankets.html",
         name: "Fox Print Baby Blanket",
         price: "\u20b93,000",
         priceNote: "",
         description: "A gentle knitted blanket featuring a sweet fox face on a soft blue ground.",
-        size: "75 x 100 cm",
+        size: "100 x 100 cm",
         personalizable: false,
         colors: [
             { name: "Blue", image: "baby-blanket-fox.jpg" }
@@ -408,13 +579,13 @@ const PRODUCTS = {
     },
 
     "baby-blanket-fruit": {
-        category: "Baby Blankets",
+        category: "Baby Throws & Blankets",
         categoryLink: "baby-blankets.html",
         name: "Fruit Print Baby Blanket",
         price: "\u20b93,000",
         priceNote: "",
         description: "A cheerful geometric fruit print knitted in warm orange, mint and olive tones.",
-        size: "75 x 100 cm",
+        size: "100 x 100 cm",
         personalizable: false,
         colors: [
             { name: "Multicolour", image: "baby-blanket-fruit.jpg" }
@@ -422,13 +593,13 @@ const PRODUCTS = {
     },
 
     "baby-blanket-dinosaur": {
-        category: "Baby Blankets",
+        category: "Baby Throws & Blankets",
         categoryLink: "baby-blankets.html",
         name: "Dinosaur Baby Blanket",
         price: "\u20b93,000",
         priceNote: "",
         description: "An adventurous knitted blanket featuring playful dinosaur motifs on a soft cream ground.",
-        size: "75 x 100 cm",
+        size: "100 x 100 cm",
         personalizable: false,
         colors: [
             { name: "Cream", image: "baby-blanket-dinosaur.jpg" }
@@ -436,13 +607,13 @@ const PRODUCTS = {
     },
 
     "baby-blanket-bunny": {
-        category: "Baby Blankets",
+        category: "Baby Throws & Blankets",
         categoryLink: "baby-blankets.html",
         name: "Bunny Silhouette Baby Blanket",
         price: "\u20b93,000",
         priceNote: "",
         description: "A dreamy knitted blanket with a soft bunny silhouette print.",
-        size: "75 x 100 cm",
+        size: "100 x 100 cm",
         personalizable: false,
         colors: [
             { name: "Pink", image: "baby-blanket-bunny.jpg" }
@@ -450,13 +621,13 @@ const PRODUCTS = {
     },
 
     "baby-blanket-scallop": {
-        category: "Baby Blankets",
+        category: "Baby Throws & Blankets",
         categoryLink: "baby-blankets.html",
         name: "Scallop Print Baby Blanket",
         price: "\u20b93,000",
         priceNote: "",
         description: "A bright scallop print knitted in orange, blue and white for playful nursery styling.",
-        size: "75 x 100 cm",
+        size: "100 x 100 cm",
         personalizable: false,
         colors: [
             { name: "Multicolour", image: "baby-blanket-scallop.jpg" }
@@ -464,13 +635,13 @@ const PRODUCTS = {
     },
 
     "baby-blanket-giraffe": {
-        category: "Baby Blankets",
+        category: "Baby Throws & Blankets",
         categoryLink: "baby-blankets.html",
         name: "Giraffe Baby Blanket",
         price: "\u20b93,000",
         priceNote: "",
         description: "A cherished knitted blanket featuring a friendly giraffe motif on a rich blue ground.",
-        size: "75 x 100 cm",
+        size: "100 x 100 cm",
         personalizable: false,
         colors: [
             { name: "Blue", image: "baby-blanket-giraffe.jpg" }
@@ -478,13 +649,13 @@ const PRODUCTS = {
     },
 
     "baby-blanket-pink-solid": {
-        category: "Baby Blankets",
+        category: "Baby Throws & Blankets",
         categoryLink: "baby-blankets.html",
         name: "Solid Pink Baby Blanket",
         price: "\u20b93,000",
         priceNote: "",
         description: "A simple, soft knitted blanket in a gentle solid pink.",
-        size: "75 x 100 cm",
+        size: "100 x 100 cm",
         personalizable: false,
         colors: [
             { name: "Pink", image: "baby-blanket-pink-solid.jpg" }
@@ -492,13 +663,13 @@ const PRODUCTS = {
     },
 
     "baby-blanket-sailboat": {
-        category: "Baby Blankets",
+        category: "Baby Throws & Blankets",
         categoryLink: "baby-blankets.html",
         name: "Sailboat Baby Blanket",
         price: "\u20b93,000",
         priceNote: "",
         description: "A knitted blanket in soft teal, patterned with sailboats and anchors.",
-        size: "75 x 100 cm",
+        size: "100 x 100 cm",
         personalizable: false,
         colors: [
             { name: "Teal", image: "baby-blanket-sailboat.jpg" }
@@ -506,13 +677,13 @@ const PRODUCTS = {
     },
 
     "baby-blanket-personalized-bunny": {
-        category: "Baby Blankets",
+        category: "Baby Throws & Blankets",
         categoryLink: "baby-blankets.html",
         name: "Personalized Bunny Baby Blanket",
         price: "\u20b93,000",
         priceNote: "",
         description: "A soft pink knitted blanket with a bunny motif, personalised with your little one's name.",
-        size: "75 x 100 cm",
+        size: "100 x 100 cm",
         personalizable: true,
         colors: [
             { name: "Pink", image: "baby-blanket-personalized-bunny.jpg" }
@@ -520,13 +691,13 @@ const PRODUCTS = {
     },
 
     "baby-blanket-personalized-name": {
-        category: "Baby Blankets",
+        category: "Baby Throws & Blankets",
         categoryLink: "baby-blankets.html",
         name: "Personalized Name Baby Blanket",
         price: "\u20b93,000",
         priceNote: "",
         description: "A soft knitted blanket personalised with your little one's name, available in two colourways.",
-        size: "75 x 100 cm",
+        size: "100 x 100 cm",
         personalizable: true,
         colors: [
             { name: "Blue Clouds", image: "baby-blanket-personalized-clouds.jpg" },
