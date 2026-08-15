@@ -17,6 +17,9 @@ function generateOrderId() {
 function buildItemsSummary(cart) {
     return cart.map((item) => {
         let line = item.quantity + "x " + item.name + " (" + item.variantName + ")";
+        if (item.size) {
+            line += " - Size: " + item.size;
+        }
         if (item.personalizeName) {
             line += " - Personalized: \"" + item.personalizeName + "\"";
         }
@@ -55,6 +58,9 @@ function renderCheckout() {
         const row = document.createElement("p");
         row.className = "product-option";
         let text = item.quantity + "x " + item.name + " (" + item.variantName + ")";
+        if (item.size) {
+            text += " - Size: " + item.size;
+        }
         if (item.personalizeName) {
             text += " - Personalized: \"" + item.personalizeName + "\"";
         }

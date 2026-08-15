@@ -11,6 +11,9 @@ function buildOrderMessage(cart) {
 
     cart.forEach((item) => {
         let line = item.quantity + "x " + item.name + " (" + item.variantName + ")";
+        if (item.size) {
+            line += " - Size: " + item.size;
+        }
         if (item.personalizeName) {
             line += " - Personalized: \"" + item.personalizeName + "\"";
         }
@@ -66,6 +69,12 @@ function renderCart() {
         const variant = document.createElement("p");
         variant.textContent = "Option: " + item.variantName;
         info.appendChild(variant);
+
+        if (item.size) {
+            const sizeP = document.createElement("p");
+            sizeP.textContent = "Size: " + item.size;
+            info.appendChild(sizeP);
+        }
 
         if (item.personalizeName) {
             const personalize = document.createElement("p");

@@ -19,7 +19,7 @@ function saveCart(cart) {
 }
 
 function cartItemKey(item) {
-    return [item.productId, item.variantName, item.personalizeName || ""].join("::");
+    return [item.productId, item.variantName, item.personalizeName || "", item.size || ""].join("::");
 }
 
 function addToCart(item) {

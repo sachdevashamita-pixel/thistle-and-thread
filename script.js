@@ -14,7 +14,7 @@ const PRODUCTS = {
         price: "\u20b93,500",
         priceNote: "",
         description: "A festive knitted throw with green Christmas trees and red stars, perfect for cosy winter evenings.",
-        size: "120 x 150 cm / 120 x 180 cm",
+        sizes: ["120 x 150 cm", "120 x 180 cm"],
         personalizable: false,
         colors: [
             { name: "Natural", image: "throw-christmas-tree.jpg" }
@@ -28,7 +28,7 @@ const PRODUCTS = {
         price: "\u20b93,500",
         priceNote: "",
         description: "A bold geometric maze pattern knitted in red and cream for a graphic, modern look.",
-        size: "120 x 150 cm / 120 x 180 cm",
+        sizes: ["120 x 150 cm", "120 x 180 cm"],
         personalizable: false,
         colors: [
             { name: "Red", image: "throw-maze-red.jpg" }
@@ -42,7 +42,7 @@ const PRODUCTS = {
         price: "\u20b93,500",
         priceNote: "",
         description: "A classic diamond checkerboard knit in soft green and cream tones.",
-        size: "120 x 150 cm / 120 x 180 cm",
+        sizes: ["120 x 150 cm", "120 x 180 cm"],
         personalizable: false,
         colors: [
             { name: "Green", image: "throw-checkerboard-green.jpg" }
@@ -56,7 +56,7 @@ const PRODUCTS = {
         price: "\u20b93,500",
         priceNote: "",
         description: "A warm red and cream diamond check, knitted for everyday elegance.",
-        size: "120 x 150 cm / 120 x 180 cm",
+        sizes: ["120 x 150 cm", "120 x 180 cm"],
         personalizable: false,
         colors: [
             { name: "Red", image: "throw-diamond-red.jpg" }
@@ -70,7 +70,7 @@ const PRODUCTS = {
         price: "\u20b93,500",
         priceNote: "",
         description: "Bold red, white and green vertical stripes knitted into a festive statement throw.",
-        size: "120 x 150 cm / 120 x 180 cm",
+        sizes: ["120 x 150 cm", "120 x 180 cm"],
         personalizable: false,
         colors: [
             { name: "Multicolour", image: "throw-stripe-christmas.jpg" }
@@ -84,7 +84,7 @@ const PRODUCTS = {
         price: "\u20b93,500",
         priceNote: "",
         description: "A textured cream knit finished with a bold chevron border in deep green.",
-        size: "120 x 150 cm / 120 x 180 cm",
+        sizes: ["120 x 150 cm", "120 x 180 cm"],
         personalizable: false,
         colors: [
             { name: "Cream", image: "throw-chevron-border-cream.jpg" }
@@ -98,7 +98,7 @@ const PRODUCTS = {
         price: "\u20b93,500",
         priceNote: "",
         description: "A classic fair isle reindeer motif bordered with a traditional snowflake pattern.",
-        size: "120 x 150 cm / 120 x 180 cm",
+        sizes: ["120 x 150 cm", "120 x 180 cm"],
         personalizable: false,
         colors: [
             { name: "Natural", image: "throw-reindeer.jpg" }
@@ -112,7 +112,7 @@ const PRODUCTS = {
         price: "\u20b93,500",
         priceNote: "",
         description: "A timeless solid knit throw in a soft, everyday palette, available in five colours.",
-        size: "120 x 150 cm / 120 x 180 cm",
+        sizes: ["120 x 150 cm", "120 x 180 cm"],
         personalizable: false,
         colors: [
             { name: "Mint", image: "throw-solid-mint.jpg" },
@@ -130,7 +130,7 @@ const PRODUCTS = {
         price: "\u20b93,500",
         priceNote: "",
         description: "A cream base knitted with playful pink, grey and mustard stripes.",
-        size: "120 x 150 cm / 120 x 180 cm",
+        sizes: ["120 x 150 cm", "120 x 180 cm"],
         personalizable: false,
         colors: [
             { name: "Cream Multi", image: "throw-stripe-multicolor.jpg" }
@@ -144,7 +144,7 @@ const PRODUCTS = {
         price: "\u20b93,500",
         priceNote: "",
         description: "Rich maroon, pink and sage colour-blocking knitted into one elegant throw.",
-        size: "120 x 150 cm / 120 x 180 cm",
+        sizes: ["120 x 150 cm", "120 x 180 cm"],
         personalizable: false,
         colors: [
             { name: "Multicolour", image: "throw-colorblock.jpg" }
@@ -158,7 +158,7 @@ const PRODUCTS = {
         price: "\u20b93,500",
         priceNote: "",
         description: "A marled speckle knit with a graphic, textural finish, available in two colourways.",
-        size: "120 x 150 cm / 120 x 180 cm",
+        sizes: ["120 x 150 cm", "120 x 180 cm"],
         personalizable: false,
         colors: [
             { name: "Black", image: "throw-speckle-black.jpg" },
@@ -173,7 +173,7 @@ const PRODUCTS = {
         price: "\u20b93,500",
         priceNote: "",
         description: "An abstract marbled knit in black and white for a bold, modern edge.",
-        size: "120 x 150 cm / 120 x 180 cm",
+        sizes: ["120 x 150 cm", "120 x 180 cm"],
         personalizable: false,
         colors: [
             { name: "Black/White", image: "throw-marble.jpg" }
@@ -187,7 +187,7 @@ const PRODUCTS = {
         price: "\u20b93,500",
         priceNote: "",
         description: "A timeless houndstooth check knitted in black and cream.",
-        size: "120 x 150 cm / 120 x 180 cm",
+        sizes: ["120 x 150 cm", "120 x 180 cm"],
         personalizable: false,
         colors: [
             { name: "Black", image: "throw-houndstooth-black.jpg" }
@@ -201,7 +201,7 @@ const PRODUCTS = {
         price: "\u20b93,500",
         priceNote: "",
         description: "Soft cream petal motifs knitted onto a deep black ground.",
-        size: "120 x 150 cm / 120 x 180 cm",
+        sizes: ["120 x 150 cm", "120 x 180 cm"],
         personalizable: false,
         colors: [
             { name: "Black", image: "throw-petal-black.jpg" }
@@ -215,7 +215,7 @@ const PRODUCTS = {
         price: "\u20b93,500",
         priceNote: "",
         description: "A sharp zigzag chevron knit, available in a warm tan or bold black colourway.",
-        size: "120 x 150 cm / 120 x 180 cm",
+        sizes: ["120 x 150 cm", "120 x 180 cm"],
         personalizable: false,
         colors: [
             { name: "Tan", image: "throw-chevron-zigzag-tan.jpg" },
@@ -230,7 +230,7 @@ const PRODUCTS = {
         price: "\u20b93,500",
         priceNote: "",
         description: "A playful star-shaped houndstooth knit in navy and cream.",
-        size: "120 x 150 cm / 120 x 180 cm",
+        sizes: ["120 x 150 cm", "120 x 180 cm"],
         personalizable: false,
         colors: [
             { name: "Navy", image: "throw-star-houndstooth.jpg" }
@@ -244,7 +244,7 @@ const PRODUCTS = {
         price: "\u20b95,500",
         priceNote: "",
         description: "A classic red and green tartan knit backed with soft sherpa fleece.",
-        size: "120 x 150 cm / 120 x 180 cm",
+        sizes: ["120 x 150 cm", "120 x 180 cm"],
         personalizable: false,
         colors: [
             { name: "Multicolour", image: "throw-tartan-plaid.jpg" }
@@ -258,7 +258,7 @@ const PRODUCTS = {
         price: "\u20b93,500",
         priceNote: "",
         description: "A simple, textured cream knit finished with a soft tasselled fringe.",
-        size: "120 x 150 cm / 120 x 180 cm",
+        sizes: ["120 x 150 cm", "120 x 180 cm"],
         personalizable: false,
         colors: [
             { name: "Cream", image: "throw-fringed-cream.jpg" }
@@ -272,7 +272,7 @@ const PRODUCTS = {
         price: "\u20b93,500",
         priceNote: "",
         description: "A classic black and cream houndstooth check, knitted into a soft, foldable throw.",
-        size: "120 x 150 cm / 120 x 180 cm",
+        sizes: ["120 x 150 cm", "120 x 180 cm"],
         personalizable: false,
         colors: [
             { name: "Black", image: "throw-houndstooth-fold.jpg" }
@@ -286,7 +286,7 @@ const PRODUCTS = {
         price: "\u20b93,500",
         priceNote: "",
         description: "A bold geometric mosaic of interlocking circles, knitted in rust, olive, black and cream.",
-        size: "120 x 150 cm / 120 x 180 cm",
+        sizes: ["120 x 150 cm", "120 x 180 cm"],
         personalizable: false,
         colors: [
             { name: "Multicolour", image: "throw-mosaic-circle.jpg" }
@@ -300,7 +300,7 @@ const PRODUCTS = {
         price: "\u20b93,500",
         priceNote: "",
         description: "A cream knitted throw with a textured diamond lattice and delicate floral motif.",
-        size: "120 x 150 cm / 120 x 180 cm",
+        sizes: ["120 x 150 cm", "120 x 180 cm"],
         personalizable: false,
         colors: [
             { name: "Cream", image: "throw-diamond-lattice.jpg" }
@@ -314,7 +314,7 @@ const PRODUCTS = {
         price: "\u20b93,500",
         priceNote: "",
         description: "A festive zigzag chevron knit in red, forest green, sage and cream.",
-        size: "120 x 150 cm / 120 x 180 cm",
+        sizes: ["120 x 150 cm", "120 x 180 cm"],
         personalizable: false,
         colors: [
             { name: "Multicolour", image: "throw-alpine-chevron.jpg" }
@@ -328,7 +328,7 @@ const PRODUCTS = {
         price: "\u20b93,500",
         priceNote: "",
         description: "A finely textured seed-stitch knit throw, available in three earthy colourways.",
-        size: "120 x 150 cm / 120 x 180 cm",
+        sizes: ["120 x 150 cm", "120 x 180 cm"],
         personalizable: false,
         colors: [
             { name: "Sage", image: "throw-textured-knit-sage.jpg" },
@@ -344,7 +344,7 @@ const PRODUCTS = {
         price: "\u20b93,500",
         priceNote: "",
         description: "A lacy diagonal stripe knit in red, green and cream, perfect for festive styling.",
-        size: "120 x 150 cm / 120 x 180 cm",
+        sizes: ["120 x 150 cm", "120 x 180 cm"],
         personalizable: false,
         colors: [
             { name: "Multicolour", image: "throw-diagonal-lace.jpg" }
@@ -358,7 +358,7 @@ const PRODUCTS = {
         price: "\u20b93,500",
         priceNote: "",
         description: "A charming grey knitted throw scattered with red and white Christmas gnomes and stars.",
-        size: "120 x 150 cm / 120 x 180 cm",
+        sizes: ["120 x 150 cm", "120 x 180 cm"],
         personalizable: false,
         colors: [
             { name: "Grey", image: "throw-gnome.jpg" }
@@ -372,7 +372,7 @@ const PRODUCTS = {
         price: "\u20b93,500",
         priceNote: "",
         description: "A cream knitted throw scattered with a red pine tree print.",
-        size: "120 x 150 cm / 120 x 180 cm",
+        sizes: ["120 x 150 cm", "120 x 180 cm"],
         personalizable: false,
         colors: [
             { name: "Cream", image: "throw-scattered-pine.jpg" }
@@ -386,7 +386,7 @@ const PRODUCTS = {
         price: "\u20b93,500",
         priceNote: "",
         description: "A festive red and white knitted throw with a Nordic-inspired sampler of snowflakes, stars and stockings.",
-        size: "120 x 150 cm / 120 x 180 cm",
+        sizes: ["120 x 150 cm", "120 x 180 cm"],
         personalizable: false,
         colors: [
             { name: "Red", image: "throw-nordic-sampler.jpg" }
@@ -400,7 +400,7 @@ const PRODUCTS = {
         price: "\u20b93,500",
         priceNote: "",
         description: "A soft white knitted throw bordered in red, finished with a scattering of snowflakes.",
-        size: "120 x 150 cm / 120 x 180 cm",
+        sizes: ["120 x 150 cm", "120 x 180 cm"],
         personalizable: false,
         colors: [
             { name: "White", image: "throw-nordic-snowflake.jpg" }
@@ -414,7 +414,7 @@ const PRODUCTS = {
         price: "\u20b95,500",
         priceNote: "",
         description: "An all-over grid of knitted pine trees, available in red or forest green.",
-        size: "120 x 150 cm / 120 x 180 cm",
+        sizes: ["120 x 150 cm", "120 x 180 cm"],
         personalizable: false,
         colors: [
             { name: "Red", image: "throw-pine-grid-red.jpg" },
@@ -429,7 +429,7 @@ const PRODUCTS = {
         price: "\u20b95,500",
         priceNote: "",
         description: "A festive cream knitted throw scattered with peppermint swirls and candy canes, reversible to a solid red back.",
-        size: "120 x 150 cm / 120 x 180 cm",
+        sizes: ["120 x 150 cm", "120 x 180 cm"],
         personalizable: false,
         colors: [
             { name: "Cream", image: "throw-peppermint.jpg" }
@@ -443,7 +443,7 @@ const PRODUCTS = {
         price: "\u20b95,500",
         priceNote: "",
         description: "A cream knitted throw featuring a whimsical garland of mittens, ornaments and candy canes, reversible to a solid red back.",
-        size: "120 x 150 cm / 120 x 180 cm",
+        sizes: ["120 x 150 cm", "120 x 180 cm"],
         personalizable: false,
         colors: [
             { name: "Cream", image: "throw-ornament-garland.jpg" }
@@ -457,7 +457,7 @@ const PRODUCTS = {
         price: "\u20b95,500",
         priceNote: "",
         description: "A gently weighted knitted blanket with a soft bobble texture, designed to bring calm and comfort.",
-        size: "100 x 150 cm",
+        sizes: ["100 x 150 cm"],
         personalizable: false,
         colors: [
             { name: "Pink", image: "weighted-blanket-pink.jpg" },
@@ -472,7 +472,7 @@ const PRODUCTS = {
         price: "\u20b9900",
         priceNote: "",
         description: "A soft pink knitted cushion scattered with cream polka dots.",
-        size: "45 x 45 cm",
+        sizes: ["45 x 45 cm"],
         personalizable: false,
         colors: [
             { name: "Pink", image: "cushion-polka-dot.jpg" }
@@ -486,7 +486,7 @@ const PRODUCTS = {
         price: "\u20b9900",
         priceNote: "",
         description: "A boucle plaid cushion with a bold graphic check, available in two colourways.",
-        size: "45 x 45 cm",
+        sizes: ["45 x 45 cm"],
         personalizable: false,
         colors: [
             { name: "Blue", image: "cushion-plaid-blue.jpg" },
@@ -501,7 +501,7 @@ const PRODUCTS = {
         price: "\u20b9900",
         priceNote: "",
         description: "A cheerful boucle cushion with a knitted rainbow and cloud motif.",
-        size: "45 x 45 cm",
+        sizes: ["45 x 45 cm"],
         personalizable: false,
         colors: [
             { name: "Cream", image: "cushion-rainbow.jpg" }
@@ -515,7 +515,7 @@ const PRODUCTS = {
         price: "\u20b9900",
         priceNote: "",
         description: "A soft boucle cushion scattered with a gentle heart print.",
-        size: "45 x 45 cm",
+        sizes: ["45 x 45 cm"],
         personalizable: false,
         colors: [
             { name: "Cream", image: "cushion-heart.jpg" }
@@ -529,7 +529,7 @@ const PRODUCTS = {
         price: "\u20b9900",
         priceNote: "",
         description: "A friendly knitted cat-face cushion in a warm orange knit.",
-        size: "45 x 45 cm",
+        sizes: ["45 x 45 cm"],
         personalizable: false,
         colors: [
             { name: "Orange", image: "cushion-cat-face.jpg" }
@@ -543,7 +543,7 @@ const PRODUCTS = {
         price: "\u20b9900",
         priceNote: "",
         description: "A festive red and cream cushion knitted with a candy cane motif.",
-        size: "45 x 45 cm",
+        sizes: ["45 x 45 cm"],
         personalizable: false,
         colors: [
             { name: "Red", image: "cushion-candy-cane.jpg" }
@@ -557,7 +557,7 @@ const PRODUCTS = {
         price: "\u20b93,000",
         priceNote: "",
         description: "A beautifully soft knitted blanket with a playful zebra motif, designed to keep little ones warm and cosy.",
-        size: "100 x 100 cm",
+        sizes: ["100 x 100 cm"],
         personalizable: false,
         colors: [
             { name: "Grey", image: "baby-blanket-zebra.jpg" }
@@ -571,7 +571,7 @@ const PRODUCTS = {
         price: "\u20b93,000",
         priceNote: "",
         description: "A gentle knitted blanket featuring a sweet fox face on a soft blue ground.",
-        size: "100 x 100 cm",
+        sizes: ["100 x 100 cm"],
         personalizable: false,
         colors: [
             { name: "Blue", image: "baby-blanket-fox.jpg" }
@@ -585,7 +585,7 @@ const PRODUCTS = {
         price: "\u20b93,000",
         priceNote: "",
         description: "A cheerful geometric fruit print knitted in warm orange, mint and olive tones.",
-        size: "100 x 100 cm",
+        sizes: ["100 x 100 cm"],
         personalizable: false,
         colors: [
             { name: "Multicolour", image: "baby-blanket-fruit.jpg" }
@@ -599,7 +599,7 @@ const PRODUCTS = {
         price: "\u20b93,000",
         priceNote: "",
         description: "An adventurous knitted blanket featuring playful dinosaur motifs on a soft cream ground.",
-        size: "100 x 100 cm",
+        sizes: ["100 x 100 cm"],
         personalizable: false,
         colors: [
             { name: "Cream", image: "baby-blanket-dinosaur.jpg" }
@@ -613,7 +613,7 @@ const PRODUCTS = {
         price: "\u20b93,000",
         priceNote: "",
         description: "A dreamy knitted blanket with a soft bunny silhouette print.",
-        size: "100 x 100 cm",
+        sizes: ["100 x 100 cm"],
         personalizable: false,
         colors: [
             { name: "Pink", image: "baby-blanket-bunny.jpg" }
@@ -627,7 +627,7 @@ const PRODUCTS = {
         price: "\u20b93,000",
         priceNote: "",
         description: "A bright scallop print knitted in orange, blue and white for playful nursery styling.",
-        size: "100 x 100 cm",
+        sizes: ["100 x 100 cm"],
         personalizable: false,
         colors: [
             { name: "Multicolour", image: "baby-blanket-scallop.jpg" }
@@ -641,7 +641,7 @@ const PRODUCTS = {
         price: "\u20b93,000",
         priceNote: "",
         description: "A cherished knitted blanket featuring a friendly giraffe motif on a rich blue ground.",
-        size: "100 x 100 cm",
+        sizes: ["100 x 100 cm"],
         personalizable: false,
         colors: [
             { name: "Blue", image: "baby-blanket-giraffe.jpg" }
@@ -655,7 +655,7 @@ const PRODUCTS = {
         price: "\u20b93,000",
         priceNote: "",
         description: "A simple, soft knitted blanket in a gentle solid pink.",
-        size: "100 x 100 cm",
+        sizes: ["100 x 100 cm"],
         personalizable: false,
         colors: [
             { name: "Pink", image: "baby-blanket-pink-solid.jpg" }
@@ -669,7 +669,7 @@ const PRODUCTS = {
         price: "\u20b93,000",
         priceNote: "",
         description: "A knitted blanket in soft teal, patterned with sailboats and anchors.",
-        size: "100 x 100 cm",
+        sizes: ["100 x 100 cm"],
         personalizable: false,
         colors: [
             { name: "Teal", image: "baby-blanket-sailboat.jpg" }
@@ -683,7 +683,7 @@ const PRODUCTS = {
         price: "\u20b93,000",
         priceNote: "",
         description: "A soft pink knitted blanket with a bunny motif, personalised with your little one's name.",
-        size: "100 x 100 cm",
+        sizes: ["100 x 100 cm"],
         personalizable: true,
         colors: [
             { name: "Pink", image: "baby-blanket-personalized-bunny.jpg" }
@@ -697,7 +697,7 @@ const PRODUCTS = {
         price: "\u20b93,000",
         priceNote: "",
         description: "A soft knitted blanket personalised with your little one's name, available in two colourways.",
-        size: "100 x 100 cm",
+        sizes: ["100 x 100 cm"],
         personalizable: true,
         colors: [
             { name: "Blue Clouds", image: "baby-blanket-personalized-clouds.jpg" },
@@ -712,7 +712,7 @@ const PRODUCTS = {
         price: "\u20b91,200",
         priceNote: "",
         description: "A structured laptop sleeve knitted in a graphic black, grey and cream stripe.",
-        size: "Fits up to 14\u2033 laptops",
+        sizes: ["Fits up to 14\u2033 laptops"],
         personalizable: false,
         colors: [
             { name: "Black/Cream", image: "laptop-sleeve-woven-stripe.jpg" }
@@ -726,7 +726,7 @@ const PRODUCTS = {
         price: "\u20b91,200",
         priceNote: "",
         description: "A softly textured tweed-knit laptop sleeve in classic grey.",
-        size: "Fits up to 14\u2033 laptops",
+        sizes: ["Fits up to 14\u2033 laptops"],
         personalizable: false,
         colors: [
             { name: "Grey", image: "laptop-sleeve-grey-tweed.jpg" }
@@ -740,7 +740,7 @@ const PRODUCTS = {
         price: "\u20b91,200",
         priceNote: "",
         description: "A softly textured tweed-knit laptop sleeve in a warm burnt orange.",
-        size: "Fits up to 14\u2033 laptops",
+        sizes: ["Fits up to 14\u2033 laptops"],
         personalizable: false,
         colors: [
             { name: "Orange", image: "laptop-sleeve-orange-tweed.jpg" }
@@ -754,7 +754,7 @@ const PRODUCTS = {
         price: "\u20b91,200",
         priceNote: "",
         description: "A simple ribbed-knit laptop sleeve in a versatile cream.",
-        size: "Fits up to 14\u2033 laptops",
+        sizes: ["Fits up to 14\u2033 laptops"],
         personalizable: false,
         colors: [
             { name: "Cream", image: "laptop-sleeve-cream-ribbed.jpg" }
@@ -768,7 +768,7 @@ const PRODUCTS = {
         price: "\u20b91,200",
         priceNote: "",
         description: "A softly quilted laptop sleeve, available in five colours.",
-        size: "Fits up to 14\u2033 laptops",
+        sizes: ["Fits up to 14\u2033 laptops"],
         personalizable: false,
         colors: [
             { name: "Yellow", image: "laptop-sleeve-quilted-yellow.jpg" },
@@ -786,7 +786,7 @@ const PRODUCTS = {
         price: "\u20b91,200",
         priceNote: "",
         description: "A soft knitted pouch featuring a fern leaf print on a sage ground.",
-        size: "24 x 17 cm",
+        sizes: ["24 x 17 cm"],
         personalizable: false,
         colors: [
             { name: "Green", image: "pouch-fern.jpg" }
@@ -800,7 +800,7 @@ const PRODUCTS = {
         price: "\u20b91,200",
         priceNote: "",
         description: "A festive boucle pouch knitted with a repeating Christmas tree print.",
-        size: "24 x 17 cm",
+        sizes: ["24 x 17 cm"],
         personalizable: false,
         colors: [
             { name: "Red", image: "pouch-christmas-tree.jpg" }
@@ -814,7 +814,7 @@ const PRODUCTS = {
         price: "\u20b91,200",
         priceNote: "",
         description: "A simple, versatile knitted pouch in a soft textured cream.",
-        size: "24 x 17 cm",
+        sizes: ["24 x 17 cm"],
         personalizable: false,
         colors: [
             { name: "Cream", image: "pouch-cream-textured.jpg" }
@@ -828,7 +828,7 @@ const PRODUCTS = {
         price: "\u20b9900",
         priceNote: "",
         description: "A smiling cloud-shaped knitted cushion in soft cream.",
-        size: "",
+        sizes: [],
         personalizable: false,
         colors: [
             { name: "Cream", image: "toy-cloud.jpg" }
@@ -842,7 +842,7 @@ const PRODUCTS = {
         price: "\u20b9900",
         priceNote: "",
         description: "A round, friendly cat-face knitted cushion in soft grey.",
-        size: "",
+        sizes: [],
         personalizable: false,
         colors: [
             { name: "Grey", image: "toy-cat-face.jpg" }
@@ -856,7 +856,7 @@ const PRODUCTS = {
         price: "\u20b9800",
         priceNote: "",
         description: "A playful round knitted cushion, available in a bold polka dot or soft checkerboard pattern.",
-        size: "",
+        sizes: [],
         personalizable: false,
         colors: [
             { name: "Polka Dot", image: "toy-ball-polka-dot.jpg" },
@@ -871,7 +871,7 @@ const PRODUCTS = {
         price: "\u20b9900",
         priceNote: "",
         description: "A soft heart-shaped knitted cushion in a gentle cream tone.",
-        size: "",
+        sizes: [],
         personalizable: false,
         colors: [
             { name: "Cream", image: "toy-heart.jpg" }
@@ -885,7 +885,7 @@ const PRODUCTS = {
         price: "\u20b9900",
         priceNote: "",
         description: "A star-shaped knitted cushion finished with a soft chevron texture.",
-        size: "",
+        sizes: [],
         personalizable: false,
         colors: [
             { name: "Pink", image: "toy-star.jpg" }
@@ -899,7 +899,7 @@ const PRODUCTS = {
         price: "\u20b9900",
         priceNote: "",
         description: "A charming fish-shaped knitted cushion finished with a soft fringed tail.",
-        size: "",
+        sizes: [],
         personalizable: false,
         colors: [
             { name: "Cream", image: "toy-fish.jpg" }
@@ -945,11 +945,44 @@ document.addEventListener("DOMContentLoaded", () => {
         priceNoteEl.style.display = "none";
     }
 
-    if (product.size) {
-        document.getElementById("size-row").style.display = "";
-        document.getElementById("product-size").textContent = product.size;
+    const sizeRow = document.getElementById("size-row");
+    const sizeGroup = document.getElementById("size-group");
+    const sizeSwatches = document.getElementById("size-swatches");
+    const selectedSizeLabel = document.getElementById("selected-size");
+    let currentSize = "";
+
+    if (product.sizes.length > 1) {
+        sizeRow.style.display = "none";
+        sizeGroup.style.display = "";
+        sizeSwatches.innerHTML = "";
+        currentSize = product.sizes[0];
+        selectedSizeLabel.textContent = currentSize;
+
+        product.sizes.forEach((s, i) => {
+            const sizeBtn = document.createElement("button");
+            sizeBtn.type = "button";
+            sizeBtn.className = "variant-pill";
+            sizeBtn.textContent = s;
+            sizeBtn.classList.toggle("active", i === 0);
+            sizeBtn.setAttribute("aria-label", "Select size " + s);
+
+            sizeBtn.addEventListener("click", () => {
+                currentSize = s;
+                selectedSizeLabel.textContent = s;
+                [...sizeSwatches.children].forEach((el) => el.classList.remove("active"));
+                sizeBtn.classList.add("active");
+            });
+
+            sizeSwatches.appendChild(sizeBtn);
+        });
+    } else if (product.sizes.length === 1) {
+        sizeGroup.style.display = "none";
+        sizeRow.style.display = "";
+        currentSize = product.sizes[0];
+        document.getElementById("product-size").textContent = currentSize;
     } else {
-        document.getElementById("size-row").style.display = "none";
+        sizeGroup.style.display = "none";
+        sizeRow.style.display = "none";
     }
 
     if (product.colors.length > 1) {
@@ -1062,6 +1095,7 @@ document.addEventListener("DOMContentLoaded", () => {
             variantName: color.name,
             variantImage: color.image,
             personalizeName: personalizeName,
+            size: currentSize,
             quantity: 1
         });
 
