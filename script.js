@@ -37,6 +37,21 @@ const PRODUCTS = {
         ]
     },
 
+    "throw-maze-brown": {
+        category: "Luxe Throws",
+        categoryLink: "throws.html",
+        name: "Brown Maze Print Throw",
+        price: "\u20b93,500",
+        priceNote: "",
+        description: "A bold geometric maze pattern knitted in warm brown and cream for a graphic, modern look.",
+        sizes: ["120 x 150 cm", "120 x 180 cm"],
+        priceBySize: {"120 x 150 cm": "\u20b93,500", "120 x 180 cm": "\u20b93,800"},
+        personalizable: false,
+        colors: [
+            { name: "Brown", image: "throw-maze-brown.jpg" }
+        ]
+    },
+
     "throw-checkerboard-green": {
         category: "Luxe Throws",
         categoryLink: "throws.html",
@@ -830,6 +845,21 @@ const PRODUCTS = {
             { name: "Grey", image: "laptop-sleeve-quilted-grey.jpg" },
             { name: "Brown", image: "laptop-sleeve-quilted-brown.jpg" },
             { name: "Beige", image: "laptop-sleeve-quilted-beige.jpg" }
+        ]
+    },
+
+    "laptop-sleeve-hexagon-stripe": {
+        category: "Laptop Sleeves",
+        categoryLink: "laptop-sleeves.html",
+        name: "Hexagon Stripe Laptop Sleeve",
+        price: "\u20b91,200",
+        priceNote: "",
+        description: "A vibrant laptop sleeve knitted in a colourful hexagon and stripe print.",
+        sizes: ["Fits up to 14\u2033 laptops"],
+        priceBySize: {},
+        personalizable: false,
+        colors: [
+            { name: "Multicolour", image: "laptop-sleeve-hexagon-stripe.jpg" }
         ]
     },
 
