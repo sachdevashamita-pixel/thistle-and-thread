@@ -8,7 +8,7 @@
    GOOGLE FONTS
 ========================================================== */
 
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..700,0..100;1,9..144,300..700,0..100&family=Nunito:wght@300;400;500;600;700;800&display=swap');
 
 /* ==========================================================
    VARIABLES
@@ -16,26 +16,36 @@
 
 :root{
 
-    --cream:#F8F6F2;
-    --warm-white:#FFFCFB;
-    --beige:#ECE5DC;
-    --taupe:#D3C5B7;
-    --sage:#8F9B8B;
-    --charcoal:#2F2F2F;
-    --text:#555555;
-    --light-text:#777777;
+    --cream:#FBF6EE;
+    --warm-white:#FFFFFF;
+    --beige:#ECE4D6;
+    --taupe:#DCD2C2;
+    --sage:#6B7A66;
+    --charcoal:#4A3A45;
+    --text:#5C4F56;
+    --light-text:#8A7B83;
 
-    --heading-font:'Cormorant Garamond', serif;
-    --body-font:'Inter', sans-serif;
+    --plum-deep:#33272F;
+    --mauve:#6E5F68;
+    --thistle:#8A6593;
+
+    --blush:#F9E3DA;
+    --peach:#F3C2AE;
+    --sky:#DCEBF2;
+    --butter:#F8ECC9;
+    --meadow:#E2EBDA;
+
+    --heading-font:'Fraunces', serif;
+    --body-font:'Nunito', sans-serif;
 
     --container:1200px;
 
-    --radius:18px;
+    --radius:26px;
 
     --transition:.35s ease;
 
     --shadow:
-    0 12px 35px rgba(0,0,0,.08);
+    0 12px 35px rgba(74,58,69,.12);
 
 }
 
@@ -102,7 +112,11 @@ h4{
 
     color:var(--charcoal);
 
-    font-weight:600;
+    font-weight:460;
+
+    font-variation-settings:"SOFT" 100;
+
+    letter-spacing:-.015em;
 
 }
 
@@ -184,11 +198,11 @@ nav{
 
     z-index:1000;
 
-    background:rgba(255,252,251,.95);
+    background:rgba(251,246,238,.95);
 
     backdrop-filter:blur(10px);
 
-    border-bottom:1px solid #e8e3db;
+    border-bottom:1px solid var(--taupe);
 
 }
 
@@ -210,7 +224,7 @@ nav{
 
     font-size:2rem;
 
-    letter-spacing:2px;
+    letter-spacing:.5px;
 
 }
 
@@ -260,7 +274,7 @@ nav{
 
     color:var(--charcoal);
 
-    font-weight:600;
+    font-weight:700;
 
 }
 
@@ -294,7 +308,7 @@ nav{
 
     inset:0;
 
-    background:rgba(0,0,0,.35);
+    background:rgba(51,39,47,.4);
 
 }
 
@@ -336,7 +350,7 @@ nav{
 
     padding:14px 34px;
 
-    border-radius:40px;
+    border-radius:999px;
 
     background:var(--charcoal);
 
@@ -344,7 +358,7 @@ nav{
 
     transition:var(--transition);
 
-    font-weight:500;
+    font-weight:700;
 
 }
 
@@ -352,7 +366,7 @@ nav{
 
     transform:translateY(-3px);
 
-    background:#444;
+    background:var(--plum-deep);
 
 }
 
@@ -360,7 +374,7 @@ nav{
 
 .instagram{
 
-    background:#2F2F2F;
+    background:var(--charcoal);
 
     margin-right:10px;
 
@@ -368,7 +382,7 @@ nav{
 
 .instagram:hover{
 
-    background:#454545;
+    background:var(--mauve);
 
 }
 
@@ -382,7 +396,7 @@ nav{
 
 .whatsapp:hover{
 
-    background:#75836F;
+    background:#58654f;
 
 }
 
@@ -404,7 +418,7 @@ nav{
 
 .two-column img{
 
-    border-radius:var(--radius);
+    border-radius:999px 999px 32px 32px;
 
     box-shadow:var(--shadow);
 
@@ -426,7 +440,7 @@ nav{
 
 .card{
 
-    background:white;
+    background:var(--warm-white);
 
     border-radius:var(--radius);
 
@@ -518,7 +532,7 @@ nav{
 
 .collection-card{
 
-    background:white;
+    background:var(--warm-white);
 
     border-radius:var(--radius);
 
@@ -541,6 +555,8 @@ nav{
     height:380px;
 
     object-fit:cover;
+
+    border-radius:999px 999px 0 0;
 
 }
 
@@ -586,11 +602,13 @@ nav{
 
     border:1px solid var(--taupe);
 
-    border-radius:40px;
+    border-radius:999px;
 
     color:var(--charcoal);
 
     font-size:.9rem;
+
+    font-weight:600;
 
     transition:var(--transition);
 
@@ -628,7 +646,7 @@ nav{
 
 .product{
 
-    background:white;
+    background:var(--warm-white);
 
     border-radius:var(--radius);
 
@@ -756,9 +774,9 @@ nav{
 
     border:none;
 
-    border-radius:40px;
+    border-radius:999px;
 
-    background:rgba(255,252,251,.9);
+    background:rgba(255,255,255,.9);
 
     color:var(--charcoal);
 
@@ -766,7 +784,7 @@ nav{
 
     font-size:.85rem;
 
-    font-weight:500;
+    font-weight:700;
 
     cursor:pointer;
 
@@ -800,7 +818,7 @@ nav{
 
     flex-shrink:0;
 
-    border-radius:12px;
+    border-radius:16px;
 
     overflow:hidden;
 
@@ -871,7 +889,7 @@ nav{
 
     border:2px solid var(--warm-white);
 
-    outline:1px solid #ddd;
+    outline:1px solid var(--taupe);
 
     cursor:pointer;
 
@@ -901,7 +919,7 @@ nav{
 
     height:56px;
 
-    border-radius:10px;
+    border-radius:14px;
 
     overflow:hidden;
 
@@ -945,13 +963,15 @@ nav{
 
     border:1px solid var(--taupe);
 
-    border-radius:40px;
+    border-radius:999px;
 
-    background:white;
+    background:var(--warm-white);
 
     color:var(--charcoal);
 
     font-size:.9rem;
+
+    font-weight:600;
 
     cursor:pointer;
 
@@ -997,15 +1017,15 @@ nav{
 
     padding:14px 16px;
 
-    border:1px solid #ddd;
+    border:1px solid var(--taupe);
 
-    border-radius:12px;
+    border-radius:16px;
 
     font-family:var(--body-font);
 
     font-size:1rem;
 
-    background:white;
+    background:var(--warm-white);
 
 }
 
@@ -1023,9 +1043,9 @@ nav{
 
     padding-top:25px;
 
-    border-top:1px solid #e8e3db;
+    border-top:1px solid var(--taupe);
 
-    font-weight:600;
+    font-weight:700;
 
     color:var(--charcoal);
 
@@ -1129,7 +1149,7 @@ nav{
 
     z-index:2000;
 
-    background:rgba(20,18,16,.92);
+    background:rgba(31,24,28,.92);
 
     justify-content:center;
 
@@ -1153,7 +1173,7 @@ nav{
 
     max-height:85vh;
 
-    border-radius:12px;
+    border-radius:16px;
 
     box-shadow:0 20px 60px rgba(0,0,0,.4);
 
@@ -1201,7 +1221,7 @@ nav{
 
     gap:25px;
 
-    background:white;
+    background:var(--warm-white);
 
     border-radius:var(--radius);
 
@@ -1221,7 +1241,7 @@ nav{
 
     object-fit:cover;
 
-    border-radius:12px;
+    border-radius:16px;
 
     flex-shrink:0;
 
@@ -1269,7 +1289,7 @@ nav{
 
     border-radius:50%;
 
-    background:white;
+    background:var(--warm-white);
 
     cursor:pointer;
 
@@ -1360,15 +1380,15 @@ textarea{
 
     padding:16px;
 
-    border:1px solid #ddd;
+    border:1px solid var(--taupe);
 
-    border-radius:12px;
+    border-radius:16px;
 
     font-family:var(--body-font);
 
     font-size:1rem;
 
-    background:white;
+    background:var(--warm-white);
 
 }
 
@@ -1395,7 +1415,7 @@ textarea:focus{
 
 footer{
 
-    background:#2F2F2F;
+    background:var(--charcoal);
 
     color:white;
 
@@ -1425,13 +1445,13 @@ footer h3{
 
 footer p{
 
-    color:#d8d8d8;
+    color:#e3dbe0;
 
 }
 
 footer a{
 
-    color:#d8d8d8;
+    color:#e3dbe0;
 
     transition:var(--transition);
 
@@ -1465,13 +1485,15 @@ footer a:hover{
 
     padding:10px 22px;
 
-    border-radius:40px;
+    border-radius:999px;
 
-    background:#444;
+    background:var(--plum-deep);
 
     color:white;
 
     font-size:.85rem;
+
+    font-weight:600;
 
     white-space:nowrap;
 
@@ -1497,7 +1519,7 @@ footer a:hover{
 
     padding-top:25px;
 
-    color:#bfbfbf;
+    color:#cbb9c4;
 
     font-size:.9rem;
 
