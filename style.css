@@ -532,15 +532,17 @@ nav{
 
 .collection-card{
 
-    background:var(--warm-white);
+    background:transparent;
 
-    border-radius:var(--radius);
+    border-radius:0;
 
-    overflow:hidden;
+    overflow:visible;
 
-    box-shadow:var(--shadow);
+    box-shadow:none;
 
     transition:var(--transition);
+
+    text-align:center;
 
 }
 
@@ -552,29 +554,33 @@ nav{
 
 .collection-card img{
 
-    height:380px;
+    aspect-ratio:4/5;
+
+    height:auto;
 
     object-fit:cover;
 
-    border-radius:999px 999px 0 0;
+    border-radius:999px 999px 28px 28px;
+
+    box-shadow:var(--shadow);
 
 }
 
 .collection-info{
 
-    padding:30px;
+    padding:20px 6px 0;
 
 }
 
 .collection-info h3{
 
-    margin-bottom:15px;
+    margin-bottom:10px;
 
 }
 
 .collection-info p{
 
-    margin-bottom:25px;
+    margin-bottom:20px;
 
 }
 
