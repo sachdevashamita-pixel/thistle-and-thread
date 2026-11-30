@@ -1372,6 +1372,44 @@ document.addEventListener("DOMContentLoaded", () => {
 
     renderColor(0);
 
+    (function injectProductSchema(){
+        const parsePrice = (s) => parseInt(String(s).replace(/[^\d]/g, ""), 10);
+        const baseUrl = "https://thistleandthread.in/";
+        const offer = {};
+        const sizePrices = product.sizes.length > 1
+            ? Object.values(product.priceBySize).map(parsePrice)
+            : [parsePrice(product.price)];
+
+        if (sizePrices.length > 1) {
+            offer["@type"] = "AggregateOffer";
+            offer.lowPrice = Math.min(...sizePrices);
+            offer.highPrice = Math.max(...sizePrices);
+            offer.priceCurrency = "INR";
+            offer.offerCount = sizePrices.length;
+        } else {
+            offer["@type"] = "Offer";
+            offer.price = sizePrices[0];
+            offer.priceCurrency = "INR";
+            offer.availability = "https://schema.org/InStock";
+        }
+
+        const schema = {
+            "@context": "https://schema.org",
+            "@type": "Product",
+            name: product.name,
+            description: product.longDescription || product.description,
+            image: baseUrl + product.colors[0].image,
+            sku: productId,
+            brand: { "@type": "Brand", name: "Thistle & Thread" },
+            offers: offer
+        };
+
+        const tag = document.createElement("script");
+        tag.type = "application/ld+json";
+        tag.textContent = JSON.stringify(schema);
+        document.head.appendChild(tag);
+    })();
+
     function openLightbox(){
         lightbox.classList.add("open");
     }

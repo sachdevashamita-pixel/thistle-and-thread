@@ -1462,6 +1462,48 @@ nav{
 }
 
 /* ==========================================================
+   FAQ
+========================================================== */
+
+.faq-list{
+
+    max-width:800px;
+
+    margin:0 auto;
+
+}
+
+.faq-item{
+
+    padding:26px 0;
+
+    border-bottom:1px solid var(--taupe);
+
+}
+
+.faq-item:first-child{
+
+    border-top:1px solid var(--taupe);
+
+}
+
+.faq-item h3{
+
+    font-size:1.3rem;
+
+    margin-bottom:10px;
+
+}
+
+.faq-item p{
+
+    color:var(--text);
+
+    margin-bottom:0;
+
+}
+
+/* ==========================================================
    GUIDES
 ========================================================== */
 
